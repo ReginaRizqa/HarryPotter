@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MyHero</string>
+    <string name="title_activity_potter">PotterActivity</string>
+</resources>
